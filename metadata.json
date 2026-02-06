@@ -1,0 +1,5 @@
+{
+  "name": "HydroGraph 3D - Ocean Dynamics",
+  "description": "A 3D visualization of real-time oceanographic data (Wave Heights, Swell, Wind Waves) rendered as realistic fluid volumes.",
+  "requestFramePermissions": []
+}
